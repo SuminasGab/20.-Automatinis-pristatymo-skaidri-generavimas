@@ -1,0 +1,1 @@
+Vietinis HTTPS režimas. Numatyta HTTP veiksena nekeičiama. LOCAL_HTTPS=1 įjungia TLS tik 127.0.0.1:3000. Reikalingi vietinio sertifikato failai local-tls/key.pem ir local-tls/cert.pem, kuriuos turi paruošti patikimas administratorius. Nenaudokite nepatikimo sertifikato ir neišjunkite sertifikato tikrinimo. Vieša prieiga nepalaikoma. Prieš keičiant failus pasidarykite kopiją.
